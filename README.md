@@ -1,15 +1,27 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png"><img src="assets/hero-light.png" alt="Jayden. 서버를 운영하고, 그 서버를 더 빠르게 만듭니다." width="100%"></picture>
+<div align="center">
 
-**나를 채용해가라 네카라쿠배당토**
+# jayden0903
 
-2013년생 개발자. [SJ Soft](https://sj-soft.co.kr/)에서 서버 호스팅 [SJNoDE](https://sjnode.kr/)를 만들고 운영합니다.
+**2013 · Korean Developer**
 
-<a href="https://sjnode.kr/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sjnode-dark.png"><img src="assets/sjnode-light.png" alt="SJNoDE: VPS, 마인크래프트, 디스코드 봇 호스팅. 2026년 12월 기준 운영 중인 서버 271대, 이용 중인 고객 231명" width="100%"></picture></a>
+나를 채용해가라 네카라쿠배당토
 
-<a href="https://github.com/jayden0903/weft"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/weft-dark.png"><img src="assets/weft-light.png" alt="Weft: Paper 플러그인을 그대로 쓰는 더 빠른 마인크래프트 서버. 평균 틱 35.0 ms에서 14.9 ms" width="100%"></picture></a>
+[![SJNoDE](https://img.shields.io/badge/SJNoDE-sjnode.kr-14B87A?style=flat-square)](https://sjnode.kr/)
+[![Homebrew](https://img.shields.io/badge/brew-jayden0903%2Ftap-f9d094?style=flat-square&logo=homebrew&logoColor=black)](https://github.com/jayden0903/homebrew-tap)
 
-<p><a href="https://github.com/jayden0903/tickstorm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tickstorm-dark.png"><img src="assets/tickstorm-light.png" alt="Tickstorm: 마인크래프트 서버 부하 시험" width="423"></picture></a><a href="https://github.com/jayden0903/LidOn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lidon-dark.png"><img src="assets/lidon-light.png" alt="LidOn: 맥북을 덮어도 작업이 계속되는 앱" width="423"></picture></a><a href="https://github.com/jayden0903/minecraft-anticheat-replay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rewind-dark.png"><img src="assets/rewind-light.png" alt="RewindReplay: 안티치트 리플레이 플러그인" width="423"></picture></a><a href="https://github.com/jayden0903/folia-spawn-governor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/governor-dark.png"><img src="assets/governor-light.png" alt="SpawnGovernor: 렉 걸린 구역만 몹 스폰을 줄이는 Folia 플러그인. 4 TPS에서 19.9 TPS" width="423"></picture></a></p>
+<img src="https://skillicons.dev/icons?i=java,ts,python,swift,rust,php,linux,docker,cloudflare&perline=9" alt="Java, TypeScript, Python, Swift, Rust, PHP, Linux, Docker, Cloudflare" />
 
-<img src="https://skillicons.dev/icons?i=java,ts,python,swift,rust,php,linux,docker,cloudflare&perline=9" alt="Java, TypeScript, Python, Swift, Rust, PHP, Linux, Docker, Cloudflare" height="40">
+</div>
 
-<sub>SJNoDE 숫자는 2026년 12월 25일 기준입니다. 맥 앱은 <code>brew install --cask jayden0903/tap/lidon</code>으로 설치합니다.</sub>
+---
+
+### Projects
+
+| | What it does | Stack |
+|---|---|---|
+| [**SJNoDE**](https://sjnode.kr/) | VPS, 마인크래프트, 디스코드 봇 호스팅. 10월에 시작해서 지금 서버 270대 정도 돌아갑니다 | Python, PHP, Rust |
+| [**Weft**](https://github.com/jayden0903/weft) | Paper 1.21.4 포크. 플러그인은 그대로 쓰고 틱만 줄입니다. 흩어진 봇 20명에서 35.0 → 14.9 ms, 아직 개발 중 | Java |
+| [**Tickstorm**](https://github.com/jayden0903/tickstorm) | 마크 서버에 봇을 넣어서 몇 명부터 렉이 걸리는지, 틱에서 뭐가 오래 걸리는지 재는 도구 | TypeScript, Java |
+| [**LidOn**](https://github.com/jayden0903/LidOn) | 맥북 뚜껑을 닫아도 작업, AI 에이전트가 계속 돌게 해 주는 앱. `brew install --cask jayden0903/tap/lidon` | Swift |
+| [**RewindReplay**](https://github.com/jayden0903/minecraft-anticheat-replay) | 의심 플레이어의 마지막 1분을 그때의 몹, 블록 그대로 다시 보는 안티치트 리플레이 플러그인 | Java, Paper, Folia |
+| [**folia-spawn-governor**](https://github.com/jayden0903/folia-spawn-governor) | Folia에서 렉 걸린 리전만 몹 스폰을 줄입니다. 봇 50명이 한 리전에 묶였을 때 4 → 19.4~19.9 TPS (JVM 설정 포함) | Java, Folia |
